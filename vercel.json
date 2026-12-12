@@ -1,0 +1,7 @@
+{
+  "crons": [
+    { "path": "/api/cron/expire-holds", "schedule": "0 3 * * *" },
+    { "path": "/api/cron/reconcile-payments", "schedule": "30 3 * * *" },
+    { "path": "/api/cron/send-notifications", "schedule": "0 4 * * *" }
+  ]
+}
